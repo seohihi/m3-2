@@ -1,0 +1,11 @@
+{
+  "language": "Korean",
+  "commit_prefixes": ["feat", "fix", "docs", "refactor", "test", "chore"],
+  "use_scope": false,
+  "commit_body_required": true,
+  "pr_tone": "명확하고 간결한 실무 톤",
+  "pr_checklist": [
+    "로컬에서 커밋/PR 생성 명령이 정상 동작하는지 확인",
+    "민감정보(API Key 등)가 코드에 포함되지 않았는지 확인"
+  ]
+}
